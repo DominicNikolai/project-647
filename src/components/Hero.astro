@@ -6,29 +6,110 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 ---
 
 <label>
-  <input type="checkbox" id="input" />
-  <div class="container">
-    <div class="shadows2"></div>
-    <div class="shadows3"></div>
-    <div class="shadows4"></div>
-    <div class="shadows"></div>
-    <div class="bookmark"></div>
-    <div class="bookmark-inside"></div>
-    <div class="bookmark-outline"></div>
-    <div class="bookmark-top-shadow"></div>
-    <div class="bookmark-top"></div>
-    <div class="bookmark-top-inner"></div>
+  <input type='checkbox' id='input' />
+  <div class='container'>
+    <div class='shadows2'></div>
+    <div class='shadows3'></div>
+    <div class='shadows4'></div>
+    <div class='shadows'></div>
+    <div class='bookmark'></div>
+    <div class='bookmark-inside'></div>
+    <div class='bookmark-outline'></div>
+    <div class='bookmark-top-shadow'></div>
+    <div class='bookmark-top'></div>
+    <div class='bookmark-top-inner'></div>
   </div>
 </label>
-<svg class="filter" xmlns="http://www.w3.org/2000/svg">
-  <filter id="noise">
-    <feTurbulence baseFrequency="2.695" />
-    <feColorMatrix values="0 0 0 9 -5 0 0 0 9 -4 0 0 0 9 -5 0 0 0 0 1" />
+<svg class='filter' xmlns='http://www.w3.org/2000/svg'>
+  <filter id='noise'>
+    <feTurbulence baseFrequency='2.695'></feTurbulence>
+    <feColorMatrix values='0 0 0 9 -5 0 0 0 9 -4 0 0 0 9 -5 0 0 0 0 1'
+    ></feColorMatrix>
   </filter>
 </svg>
 
 <style is:global>
-  html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+  html,
+  body,
+  div,
+  span,
+  applet,
+  object,
+  iframe,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  blockquote,
+  pre,
+  a,
+  abbr,
+  acronym,
+  address,
+  big,
+  cite,
+  code,
+  del,
+  dfn,
+  em,
+  img,
+  ins,
+  kbd,
+  q,
+  s,
+  samp,
+  small,
+  strike,
+  strong,
+  sub,
+  sup,
+  tt,
+  var,
+  b,
+  u,
+  i,
+  center,
+  dl,
+  dt,
+  dd,
+  ol,
+  ul,
+  li,
+  fieldset,
+  form,
+  label,
+  legend,
+  table,
+  caption,
+  tbody,
+  tfoot,
+  thead,
+  tr,
+  th,
+  td,
+  article,
+  aside,
+  canvas,
+  details,
+  embed,
+  figure,
+  figcaption,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  output,
+  ruby,
+  section,
+  summary,
+  time,
+  mark,
+  audio,
+  video {
     margin: 0;
     padding: 0;
     border: 0;
@@ -36,19 +117,34 @@ const noiseUrl = baseUrl('/assets/noise.svg');
     font: inherit;
     vertical-align: baseline;
   }
-  article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  article,
+  aside,
+  details,
+  figcaption,
+  figure,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  section {
     display: block;
   }
   body {
     line-height: 1;
   }
-  ol, ul {
+  ol,
+  ul {
     list-style: none;
   }
-  blockquote, q {
+  blockquote,
+  q {
     quotes: none;
   }
-  blockquote:before, blockquote:after, q:before, q:after {
+  blockquote:before,
+  blockquote:after,
+  q:before,
+  q:after {
     content: '';
     content: none;
   }
@@ -58,22 +154,22 @@ const noiseUrl = baseUrl('/assets/noise.svg');
   }
 
   @property --fade-out {
-    syntax: "<percentage>";
+    syntax: '<percentage>';
     initial-value: 100%;
     inherits: true;
   }
   @property --pulse {
-    syntax: "<percentage>";
+    syntax: '<percentage>';
     initial-value: 0%;
     inherits: true;
   }
   @property --pulse2 {
-    syntax: "<percentage>";
+    syntax: '<percentage>';
     initial-value: 0%;
     inherits: true;
   }
   @property --copacity {
-    syntax: "<percentage>";
+    syntax: '<percentage>';
     initial-value: 0%;
     inherits: true;
   }
@@ -108,7 +204,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
   }
 
   body::after {
-    content: "";
+    content: '';
     opacity: 0.5;
     position: absolute;
     background: url('/assets/noise.svg');
@@ -120,64 +216,154 @@ const noiseUrl = baseUrl('/assets/noise.svg');
   }
 
   @keyframes shadows {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
   }
   @keyframes shadows2 {
-    from, to { scale: 1 1; }
-    50% { scale: 1 1.04; }
+    from,
+    to {
+      scale: 1 1;
+    }
+    50% {
+      scale: 1 1.04;
+    }
   }
   @keyframes shadows-reverse {
-    from { opacity: 1; }
-    to { opacity: 0; }
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
   }
   @keyframes bookmark-top {
-    from { scale: 0.975; }
-    40% { opacity: 1; --fade-out: 0%; scale: 1; }
-    to { --fade-out: -10%; opacity: 1; scale: 1.05; }
+    from {
+      scale: 0.975;
+    }
+    40% {
+      opacity: 1;
+      --fade-out: 0%;
+      scale: 1;
+    }
+    to {
+      --fade-out: -10%;
+      opacity: 1;
+      scale: 1.05;
+    }
   }
   @keyframes bookmark-top-reverse {
-    to { scale: 0.975; }
-    40% { opacity: 1; --fade-out: 0%; scale: 1; }
-    from { --fade-out: -10%; opacity: 1; scale: 1.05; }
+    to {
+      scale: 0.975;
+    }
+    40% {
+      opacity: 1;
+      --fade-out: 0%;
+      scale: 1;
+    }
+    from {
+      --fade-out: -10%;
+      opacity: 1;
+      scale: 1.05;
+    }
   }
   @keyframes bookmark-top2 {
-    from, to { scale: 1.05; }
-    50% { scale: 1.07; }
+    from,
+    to {
+      scale: 1.05;
+    }
+    50% {
+      scale: 1.07;
+    }
   }
   @keyframes bookmark-outline {
-    28% { opacity: 1; }
-    40%, 50% { scale: 1.06; }
-    42% { --fade-out: 0%; }
-    to { --fade-out: 0%; opacity: 1; scale: 1.04; }
+    28% {
+      opacity: 1;
+    }
+    40%,
+    50% {
+      scale: 1.06;
+    }
+    42% {
+      --fade-out: 0%;
+    }
+    to {
+      --fade-out: 0%;
+      opacity: 1;
+      scale: 1.04;
+    }
   }
   @keyframes bookmark-outline-reverse {
-    68% { opacity: 1; }
-    40%, 50% { scale: 1.06; }
-    42% { --fade-out: 0%; }
-    from { --fade-out: 0%; opacity: 1; scale: 1.04; }
-    to { opacity: 0; --fade-out: 100%; scale: 0.6; }
+    68% {
+      opacity: 1;
+    }
+    40%,
+    50% {
+      scale: 1.06;
+    }
+    42% {
+      --fade-out: 0%;
+    }
+    from {
+      --fade-out: 0%;
+      opacity: 1;
+      scale: 1.04;
+    }
+    to {
+      opacity: 0;
+      --fade-out: 100%;
+      scale: 0.6;
+    }
   }
   @keyframes bookmark-outline2 {
-    from, to { scale: 1.04 1.04; }
-    50% { scale: 1.04 1.02; }
+    from,
+    to {
+      scale: 1.04 1.04;
+    }
+    50% {
+      scale: 1.04 1.02;
+    }
   }
   @keyframes pulse {
-    from, to { --pulse: 0%; }
-    50% { --pulse: 4%; }
+    from,
+    to {
+      --pulse: 0%;
+    }
+    50% {
+      --pulse: 4%;
+    }
   }
   @keyframes pulse2 {
-    from { --pulse2: -30%; --copacity: 0%; }
-    50% { --copacity: 20%; }
-    to { --pulse2: -20%; --copacity: 0%; }
+    from {
+      --pulse2: -30%;
+      --copacity: 0%;
+    }
+    50% {
+      --copacity: 20%;
+    }
+    to {
+      --pulse2: -20%;
+      --copacity: 0%;
+    }
   }
   @keyframes enable-container {
-    30% { translate: -0.3vmin 0.3vmin; }
-    50% { translate: -0.4vmin -0.2vmin; }
+    30% {
+      translate: -0.3vmin 0.3vmin;
+    }
+    50% {
+      translate: -0.4vmin -0.2vmin;
+    }
   }
   @keyframes enable-container-reverse {
-    30% { translate: -0.3vmin 0.3vmin; }
-    50% { translate: -0.4vmin -0.2vmin; }
+    30% {
+      translate: -0.3vmin 0.3vmin;
+    }
+    50% {
+      translate: -0.4vmin -0.2vmin;
+    }
   }
 </style>
 
@@ -302,7 +488,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 
   .bookmark-inside::after {
     border-radius: 0.5rem;
-    content: "";
+    content: '';
     width: 100%;
     aspect-ratio: 1;
     position: absolute;
@@ -343,7 +529,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 
   .bookmark::after {
     border-radius: 0.5rem;
-    content: "";
+    content: '';
     width: 100%;
     aspect-ratio: 1;
     position: absolute;
@@ -412,7 +598,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
   }
 
   .bookmark-top::before {
-    content: "";
+    content: '';
     position: absolute;
     background: rgba(5, 5, 5, 1.7);
     opacity: 0.19;
@@ -427,7 +613,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 
   .bookmark-top::after {
     border-radius: 0.5rem;
-    content: "r";
+    content: 'r';
     width: 100%;
     aspect-ratio: 1;
     position: absolute;
@@ -478,7 +664,7 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 
   .bookmark-top-inner::after {
     border-radius: 0.5rem;
-    content: "";
+    content: '';
     width: 100%;
     aspect-ratio: 1;
     position: absolute;
@@ -608,13 +794,13 @@ const noiseUrl = baseUrl('/assets/noise.svg');
 </style>
 
 <script>
-  const input = document.getElementById('input') as HTMLInputElement
-  setTimeout(() => (input.checked = !input.checked), 300)
-  const interval = setInterval(() => (input.checked = !input.checked), 4000)
+  const input = document.getElementById('input') as HTMLInputElement;
+  setTimeout(() => (input.checked = !input.checked), 300);
+  const interval = setInterval(() => (input.checked = !input.checked), 4000);
   addEventListener('click', () => {
-    clearInterval(interval)
-  })
+    clearInterval(interval);
+  });
   addEventListener('touchstart', () => {
-    clearInterval(interval)
-  })
+    clearInterval(interval);
+  });
 </script>
